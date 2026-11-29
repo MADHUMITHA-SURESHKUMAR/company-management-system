@@ -1,0 +1,3 @@
+-- Company Management System
+-- Sample records for all database tables
+-- Database: PostgreSQL
